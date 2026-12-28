@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+research/
+walletconnect.txt/
+supabase.txt..txt
+error on admin panel/
+*.har
+.next/
+node_modules/
+*.tsbuildinfo
